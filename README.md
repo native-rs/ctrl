@@ -1,27 +1,46 @@
 <p align="center">
-  <img src="media/banner.gif" width="920" alt="ctrl · Частые настройки под рукой.">
+  <a href="media/banner.gif">
+    <picture>
+      <source media="(prefers-reduced-motion: no-preference)" srcset="media/cover-motion.webp" type="image/webp">
+      <img src="media/cover.png" alt="Ctrl · Нужные настройки в одной панели" width="920" height="306">
+    </picture>
+  </a>
 </p>
 
-<h1 align="center">ctrl</h1>
-
-<p align="center">Открой частые настройки поверх рабочего стола и сразу возвращайся к делу.</p>
+<h1 align="center">Ctrl · Нужные настройки в одной панели</h1>
 
 <p align="center">
-  <a href="https://github.com/native-rs"><img src="media/action-1.png" width="149" height="37" alt="Открыть native."></a>
-  <a href="https://github.com/native-rs/ctrl/issues"><img src="media/action-2.png" width="195" height="37" alt="Идеи и обратная связь"></a>
+  Открой частые настройки поверх рабочего стола и сразу возвращайся к делу.
 </p>
 
 <p align="center">
-  <img src="media/badge-1.png" width="72" height="27" alt="Windows">
-  <img src="media/badge-2.png" width="97" height="27" alt="В разработке">
+  <a href="https://github.com/native-rs/ctrl/issues/new"><img src="media/cta-1.png" width="192" height="39" alt="Предложить сценарий"></a>
+  <a href="https://github.com/native-rs#компоненты"><img src="media/cta-2.png" width="152" height="39" alt="Все компоненты"></a>
 </p>
 
-> Проект в работе. Здесь описано, что готовится для первой версии.
+<p align="center">
+  <img src="media/status-1.png" width="80" height="27" alt="Windows">
+  <img src="media/status-2.png" width="108" height="27" alt="В разработке">
+</p>
+
+<p align="center">
+  <a href="#что-готовим">Что готовим</a> · <a href="#пример">Сценарий</a> · <a href="media/banner.gif">Открыть анимацию</a>
+</p>
+
+> Готовится первый выпуск.
 
 ## Что готовим
 
-- **Собрать нужное в одном месте.** Иметь короткий путь к действиям, ради которых сейчас приходится открывать отдельные настройки.
-- **Видеть состояние сразу.** Показывать состояние переключателя рядом с самим действием.
-- **Держать панель компактной.** Открывать её на пару секунд и закрывать сразу после изменения.
+<table>
+  <tr><td width="33%" valign="top"><strong>Собрать нужное в одном месте</strong><br>Иметь короткий путь к действиям, ради которых сейчас приходится открывать отдельные настройки.</td><td width="33%" valign="top"><strong>Видеть состояние сразу</strong><br>Показывать состояние переключателя рядом с самим действием.</td><td width="33%" valign="top"><strong>Держать панель компактной</strong><br>Открывать её на пару секунд и закрывать сразу после изменения.</td></tr>
+</table>
 
-<p align="center"><a href="https://github.com/native-rs">native. · Windows, refined.</a></p>
+## Пример
+
+**Настройка поверх рабочего окна.** Открыть компактную панель, увидеть текущее состояние нужной настройки, изменить её и закрыть панель.
+
+## В составе native.
+
+[Shift](https://github.com/native-rs/shift)
+
+[Весь каталог](https://github.com/native-rs#компоненты)
